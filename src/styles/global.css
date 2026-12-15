@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-big-shoulders: var(--font-big-shoulders);
+  --font-lexend-deca: var(--font-lexend-deca);
+}
+
+@theme {
+  /* Primary */
+  --color-theme-gold-500: hsl(31, 77%, 52%);
+  --color-theme-gold-800: hsl(184, 100%, 22%);
+  --color-theme-green-950: hsl(179, 100%, 13%);
+
+  /* Neutral */
+  --color-theme-transparent-white: hsla(0, 0%, 100%, 0.75); /* paragraphs */
+  --color-theme-gray-100: hsl(0, 0%, 95%); /* background, headings, buttons */
+
+  --text-theme-base: 0.9375rem;
+}
