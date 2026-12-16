@@ -1,5 +1,7 @@
 ---
 import MainLayout from "@/layouts/MainLayout.astro";
+
+import vehicles from "@/data/vehicles";
 ---
 
 <MainLayout
@@ -7,6 +9,15 @@ import MainLayout from "@/layouts/MainLayout.astro";
   description="A 3-column preview card component challenge from Frontend Mentor."
 >
   <main>
-    <!-- Begin your journey here... -->
+    {
+      vehicles.map((vehicle) => (
+        <div>
+          <vehicle.icon />
+          <h2>{vehicle.name}</h2>
+          <p>{vehicle.description}</p>
+          <a href="/">Learn More</a>
+        </div>
+      ))
+    }
   </main>
 </MainLayout>
