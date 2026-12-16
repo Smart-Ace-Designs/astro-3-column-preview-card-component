@@ -22,14 +22,16 @@ const textVariants = {
 };
 ---
 
-<article class:list={[bgVariants[color as keyof typeof bgVariants]]} {...rest}>
-  <Icon />
-  <h2 class="font-big-shoulders text-4xl font-bold text-theme-gray-100 uppercase">{name}</h2>
-  <p class="font-lexend-deca text-theme-transparent-white">{description}</p>
+<article class:list={[bgVariants[color as keyof typeof bgVariants], "p-12"]} {...rest}>
+  <div class="mb-11">
+    <Icon />
+  </div>
+  <h2 class="mb-7 font-big-shoulders text-4xl font-bold text-theme-gray-100 uppercase">{name}</h2>
+  <p class="mb-21 font-lexend-deca leading-6 text-theme-transparent-white/75">{description}</p>
   <a
     class:list={[
       textVariants[color as keyof typeof textVariants],
-      "inline-block rounded-full bg-theme-gray-100 p-3 font-lexend-deca",
+      "inline-block cursor-pointer rounded-full bg-theme-gray-100 px-8 py-3 font-lexend-deca transition-colors duration-300 hover:bg-transparent hover:text-theme-transparent-white/75 hover:outline-2 hover:outline-theme-transparent-white/75",
     ]}
     href="/">Learn More</a
   >
