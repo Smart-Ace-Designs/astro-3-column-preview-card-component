@@ -11,8 +11,9 @@ import vehicles from "@/data/vehicles";
   description="A 3-column preview card component challenge from Frontend Mentor."
 >
   <main class="flex min-h-dvh items-center justify-center p-6">
-    <section class="grid w-full max-w-230 grid-cols-1 overflow-hidden rounded-lg md:grid-cols-3">
+    <h1 class="sr-only" id="">Vehicle Options</h1>
+    <div class="grid w-full max-w-230 grid-cols-1 overflow-hidden rounded-lg md:grid-cols-3">
       {vehicles.map((item) => <VehicleCard vehicle={item} />)}
-    </section>
+    </div>
   </main>
 </MainLayout>

@@ -31,10 +31,10 @@ const textVariants = {
   <a
     class:list={[
       textVariants[color as keyof typeof textVariants],
-      "inline-block cursor-pointer rounded-full bg-theme-gray-100 px-8 py-3 font-lexend-deca outline-2 outline-transparent transition-colors duration-300 hover:bg-transparent hover:text-theme-transparent-white/75 hover:outline-theme-transparent-white/75",
+      "inline-block rounded-full bg-theme-gray-100 px-8 py-3 font-lexend-deca outline-2 outline-transparent transition-colors duration-300 hover:bg-transparent hover:text-theme-transparent-white/75 hover:outline-theme-transparent-white/75 focus-visible:bg-transparent focus-visible:text-theme-transparent-white/75 focus-visible:outline-theme-transparent-white/75",
     ]}
     href="/"
   >
-    Learn More
+    Learn More<span class="sr-only"> about {name}</span>
   </a>
 </article>
