@@ -1,0 +1,17 @@
+---
+import type { Vehicle } from "@/data/vehicles";
+
+interface Props {
+  vehicle: Vehicle;
+}
+const {
+  vehicle: { name, description, icon: Icon },
+} = Astro.props;
+---
+
+<article>
+  <Icon />
+  <h2>{name}</h2>
+  <p>{description}</p>
+  <a href="/">Learn More</a>
+</article>

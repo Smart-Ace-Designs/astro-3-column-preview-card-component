@@ -1,6 +1,8 @@
 ---
 import MainLayout from "@/layouts/MainLayout.astro";
 
+import VehicleCard from "@/components/VehicleCard.astro";
+
 import vehicles from "@/data/vehicles";
 ---
 
@@ -8,16 +10,9 @@ import vehicles from "@/data/vehicles";
   title="Frontend Mentor | 3-Column Preview Card Component"
   description="A 3-column preview card component challenge from Frontend Mentor."
 >
-  <main>
-    {
-      vehicles.map((vehicle) => (
-        <div>
-          <vehicle.icon />
-          <h2>{vehicle.name}</h2>
-          <p>{vehicle.description}</p>
-          <a href="/">Learn More</a>
-        </div>
-      ))
-    }
+  <main class="flex min-h-dvh items-center justify-center">
+    <section>
+      {vehicles.map((item) => <VehicleCard vehicle={item} />)}
+    </section>
   </main>
 </MainLayout>
