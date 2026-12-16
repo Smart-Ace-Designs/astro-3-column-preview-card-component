@@ -10,7 +10,7 @@ import vehicles from "@/data/vehicles";
   title="Frontend Mentor | 3-Column Preview Card Component"
   description="A 3-column preview card component challenge from Frontend Mentor."
 >
-  <main class="flex min-h-dvh items-center justify-center px-6 py-24">
+  <main class="flex justify-center px-6 py-24 lg:py-43">
     <h1 class="sr-only">Vehicle Options</h1>
     <div class="grid w-full max-w-230 grid-cols-1 overflow-hidden rounded-lg md:grid-cols-3">
       {vehicles.map((item) => <VehicleCard vehicle={item} />)}
