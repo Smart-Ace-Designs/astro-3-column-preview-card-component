@@ -5,13 +5,32 @@ interface Props {
   vehicle: Vehicle;
 }
 const {
-  vehicle: { name, description, icon: Icon },
+  vehicle: { name, description, icon: Icon, color },
+  ...rest
 } = Astro.props;
+
+const bgVariants = {
+  gold: "bg-theme-gold-500",
+  cyan: "bg-theme-cyan-800",
+  green: "bg-theme-green-950",
+};
+
+const textVariants = {
+  gold: "text-theme-gold-500",
+  cyan: "text-theme-cyan-800",
+  green: "text-theme-green-950",
+};
 ---
 
-<article>
+<article class:list={[bgVariants[color as keyof typeof bgVariants]]} {...rest}>
   <Icon />
-  <h2 class="font-big-shoulders text-4xl font-bold uppercase">{name}</h2>
-  <p class="font-lexend-deca">{description}</p>
-  <a class="font-lexend-deca" href="/">Learn More</a>
+  <h2 class="font-big-shoulders text-4xl font-bold text-theme-gray-100 uppercase">{name}</h2>
+  <p class="font-lexend-deca text-theme-transparent-white">{description}</p>
+  <a
+    class:list={[
+      textVariants[color as keyof typeof textVariants],
+      "inline-block rounded-full bg-theme-gray-100 p-3 font-lexend-deca",
+    ]}
+    href="/">Learn More</a
+  >
 </article>
